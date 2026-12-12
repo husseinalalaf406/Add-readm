@@ -1,0 +1,58 @@
+import { useEffect, useState } from "react";
+import { useTranslation } from "react-i18next";
+import Section from "./show";
+
+const Tv = () => {
+  const [shows, setShows] = useState([]);
+  const [error, setError] = useState(null);
+  const [retryCount, setRetryCount] = useState(0);
+  const { i18n } = useTranslation();
+
+  useEffect(() => {
+    const apiLang = i18n.language === 'ar' ? 'ar' : 'en-US';
+    setError(null);
+    fetch(
+      `/.netlify/functions/tmdb?path=${encodeURIComponent(`/trending/tv/week?language=${apiLang}`)}`
+    )
+      .then((res) => {
+        if (!res.ok) {
+          throw new Error("api");
+        }
+        return res.json();
+      })
+      .then((data) => {
+        if (!data.results) {
+          throw new Error("api");
+        }
+        const tvShows = data.results.map((show) => ({
+          image: show.poster_path
+            ? `https://image.tmdb.org/t/p/w500${show.poster_path}`
+            : "https://via.placeholder.com/500x750?text=No+Image",
+          title: show.name,
+          id:show.id,
+
+          subtitle: show.first_air_date,
+          url: `/tv/${show.id}`, // detail page if you want later
+        }));
+        setShows(tvShows);
+      })
+      .catch((err) => {
+        console.error(err);
+        if (!navigator.onLine) {
+          setError("offline");
+        } else {
+          setError("network");
+        }
+      });
+  }, [i18n.language, retryCount]);
+ 
+  const handleRetry = () => {
+    setRetryCount((prev) => prev + 1);
+  };
+
+  return(<Section items={shows} error={error} onRetry={handleRetry}  />)
+}
+
+
+
+export default Tv;
