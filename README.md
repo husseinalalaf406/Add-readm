@@ -136,19 +136,17 @@ The application follows a modular SPA architecture with clear separation between
 
 ## 📸 Screenshots
 
-> *Note: The screenshots below are included in the repository's `screenshots/` directory and showcase core application views.*
-
-| Movie Details (Light Mode) | Embedded Trailer Player |
+| Home Hero & AI Movie Assistant | Discovery Carousels & Progress Bars |
 | :---: | :---: |
-| ![Movie Details Light Mode](./screenshots/screenshot3.png) | ![Embedded Trailer Player](./screenshots/screenshot4.png) |
+| ![Home Hero and AI Movie Assistant](./screenshots/home-hero.png) | ![Discovery Carousels](./screenshots/home-carousels.png) |
 
-| Favorites Action State | Watchlist / Favorites Grid |
+| Movie Details & Metadata Badges | Movie Facts & Cast Showcase |
 | :---: | :---: |
-| ![Favorites Action State](./screenshots/screenshot5.png) | ![Favorites Grid](./screenshots/screenshot6.png) |
+| ![Movie Details Page](./screenshots/movie-details.png) | ![Movie Facts and Cast](./screenshots/movie-facts-cast.png) |
 
-| Discover Navigation Dropdown | Movie Details (Dark Mode) |
+| Persistent Favorites & Footer | Bilingual Arabic (RTL) Experience |
 | :---: | :---: |
-| ![Discover Navigation Dropdown](./screenshots/screenshot7.png) | ![Movie Details Dark Mode](./screenshots/screenshot10.png) |
+| ![Favorites Page](./screenshots/favorites.png) | ![Arabic RTL Mode](./screenshots/arabic-rtl.png) |
 
 ---
 
