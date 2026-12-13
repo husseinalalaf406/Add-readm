@@ -906,7 +906,7 @@ module.exports = function (app) {
   };
 
   app.get('/api/tmdb', handler);
-  app.get('/api/tmdb/*', handler);
+  app.get(/^\/api\/tmdb\/.*/, handler);
   app.get('/.netlify/functions/tmdb', handler);
 
   function getContextualRecommendation(prompt, isArabic) {

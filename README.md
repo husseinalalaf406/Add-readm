@@ -4,7 +4,7 @@
 
 **A bilingual (English / Arabic RTL), responsive movie and TV discovery web application featuring a WebGL shader hero showcase, server-side AI recommendation assistant, real-time TMDB search, and persistent watchlist management.**
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-Visit_Site-25eb81?style=for-the-badge&logo=netlify&logoColor=0a0a0f)](https://graceful-pony-07cf2f.netlify.app/)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Visit_Site-25eb81?style=for-the-badge)](https://movieainet.ai.studio/)
 [![React](https://img.shields.io/badge/React_19-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://react.dev/)
 [![React Router](https://img.shields.io/badge/React_Router_v7-CA4245?style=for-the-badge&logo=react-router&logoColor=white)](https://reactrouter.com/)
 [![Material UI](https://img.shields.io/badge/MUI_v7-007FFF?style=for-the-badge&logo=mui&logoColor=white)](https://mui.com/)
@@ -20,8 +20,7 @@
 
 ## 🔗 Live Demo
 
-- **Deployed Website:** **[https://graceful-pony-07cf2f.netlify.app/](https://graceful-pony-07cf2f.netlify.app/)**
-  *(Note: Detected from the project's existing deployment configuration. Update this URL manually if you publish to a new domain.)*
+- **Deployed Website:** **[https://movieainet.ai.studio/](https://movieainet.ai.studio/)**
 
 ---
 

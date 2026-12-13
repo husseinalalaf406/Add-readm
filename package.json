@@ -13,6 +13,7 @@
     "@testing-library/react": "^16.3.0",
     "@testing-library/user-event": "^13.5.0",
     "bootstrap": "^5.3.8",
+    "express": "^5.3.0",
     "gsap": "^3.13.0",
     "i18next": "^26.3.6",
     "ogl": "^1.0.11",
@@ -27,7 +28,7 @@
   },
   "scripts": {
     "dev": "PORT=3000 HOST=0.0.0.0 react-scripts start",
-    "start": "PORT=3000 HOST=0.0.0.0 react-scripts start",
+    "start": "node server.js",
     "build": "DISABLE_ESLINT_PLUGIN=true react-scripts build && rm -rf dist && cp -r build dist",
     "lint": "eslint src",
     "test": "react-scripts test",
